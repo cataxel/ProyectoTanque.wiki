@@ -1,7 +1,7 @@
 # Welcome to the ProyectoTanque wiki!
 
 ## Indice
-> 1. Electronica 
+> 1. [Electronica](https://github.com/cataxel/ProyectoTanque/wiki/Electronica)
 > 1. Unity
 
 ***
