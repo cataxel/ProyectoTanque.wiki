@@ -1,8 +1,8 @@
 # Welcome to the ProyectoTanque wiki!
 
 ## Indice
-> 1.Electronica 
-> 2.Unity
+> 1. Electronica 
+> 1. Unity
 
 ***
 
