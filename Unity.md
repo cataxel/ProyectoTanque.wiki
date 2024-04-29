@@ -1,6 +1,6 @@
 # Pagina principal Unity
 ## Descripción
-El juego consiste en un control remoto de un tanque físico, el cual se conectara de forma remota atra vez de wifi al tanque, el juego se controlara desde la computadora o teléfono celular.
+El juego consiste en un control remoto de un tanque físico, el cual se conectara de forma remota atravez de wifi al tanque, el juego se controlara desde la computadora o teléfono celular.
 
 ***
 ## Controles
@@ -9,6 +9,7 @@ El juego consiste en un control remoto de un tanque físico, el cual se conectar
 > "d" moverá el tanque a la derecha <br>
 > "w" moverá el tanque hacia delante <br>
 > "s" moverá el tanque hacia atrás <br>
+> "shift izquierdo" se usara para aumentar 
 
 ### movimiento del ratón
 Este controlara la mira del tanque en el juego
