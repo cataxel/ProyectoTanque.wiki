@@ -173,3 +173,116 @@ Los servomotores serán empleados para controlar movimientos específicos del ta
 Se integrará una cámara de video al tanque para la visualización en tiempo real del entorno circundante desde la perspectiva del vehículo. Esta cámara estará montada en una posición estratégica para ofrecer una vista amplia y clara del entorno. Se utilizarán protocolos de comunicación adecuados para la transmisión de video desde la cámara al software Unity.
 7.6	Impresora 3D
 La impresora 3D será utilizada para la fabricación de las piezas estructurales del tanque. Se imprimirán las diferentes partes del vehículo, como el cuerpo, los costados, la tapa y los soportes, utilizando materiales plásticos resistentes y duraderos. Se emplearán técnicas de modelado y diseño asistido por computadora (CAD) para crear los archivos de diseño necesarios para la impresión 3D.
+
+8.	Arquitectura del sistema
+
+8.1	Descripción de la integración entre Unity y Arduino 
+
+Para la integración de Unity con Arduino, utilizamos diferentes programas y librerías, primero, usamos Visual Studio para crear una clase llamada conectionArduino.cs, con la finalidad de añadir ahí la conexión que tendrá con el modulo wifi ESP32.
+Dentro de la clase, añadimos una un client de tipo TcpCliente, para la conexión con el módulo, después un stream de tipo NetworkStream para enviar y recibir los datos; teniendo esto, pasamos a crear un método Connect, que recibe como parámetros un host (aquí se coloca el nombre del host al que se conectará el cliente TCP)  y un port (aquí se coloca el número del puerto al que el host se conectará el cliente).
+Seguimos añadiendo un método llamada SendData, el cual servirá para enviar los datos al módulo ESP32, este método recibe como parámetro data, que es en donde se colocarán los datos para enviarlos al ESP32.
+Por último tenemos un método llamado CloseConnection, este método servirá para cerrar la conexión con el módulo ESP32.
+
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using System.Net.Sockets;
+using System.Text;
+
+/// <summary>
+/// Clase conectionArduino para manejar la conexión con el módulo WiFi ESP8266.
+/// </summary>
+public class conectionArduino
+{
+    // Cliente TCP para la conexión con el módulo WiFi ESP8266
+    private TcpClient client;
+    // Flujo de red para enviar y recibir datos
+    private NetworkStream stream;
+    /// <summary>
+    /// Método Connect para establecer la conexión con el módulo WiFi ESP8266.
+    /// </summary>
+    /// <param name="host">El nombre del host al que se conectará el cliente TCP.</param>
+    /// <param name="port">El número de puerto en el host al que se conectará el cliente TCP.</param>
+    public void Connect(string host, int port)
+    {
+        client = new TcpClient(host, port);
+        stream = client.GetStream();
+    }
+    /// <summary>
+    /// Método SendData para enviar datos al módulo WiFi ESP8266.
+    /// </summary>
+    /// <param name="data">Los datos que se enviarán al módulo WiFi ESP8266.</param>
+    public void SendData(string data)
+    {
+        if (client != null)
+        {
+            byte[] bytes = Encoding.ASCII.GetBytes(data);
+            stream.Write(bytes, 0, bytes.Length);
+        }
+    }
+    /// <summary>
+    /// Método CloseConnection para cerrar la conexión con el módulo WiFi ESP8266.
+    /// </summary>
+    public void CloseConnection()
+    {
+        stream.Close();
+        client.Close();
+    }
+}
+
+8.2	Diagrama de la arquitectura del sistema
+
+9.	Planificación y Cronograma 
+
+9.1	Etapas del Proyecto
+1.- Diseño del tanque 
+El diseño del tanque es una etapa crucial en el proceso de desarrollo de un tanque robótico, ya que establece las bases para su construcción y funcionamiento:
+*Definición de requisitos: Antes de comenzar con el diseño, es importante definir claramente los requisitos y objetivos del tanque. Esto incluye determinar su tamaño, peso, velocidad, capacidad de carga, tipo de terreno sobre el que operará, duración de la batería, entre otros. Estos requisitos servirán como guía durante todo el proceso de diseño.
+*Diseño conceptual: Con base en los requisitos establecidos y la investigación realizada, se puede comenzar a desarrollar un diseño conceptual del tanque. Esto puede incluir bocetos, diagramas y modelos 3D que representen la apariencia general y la disposición de los componentes principales, como motores, ruedas, chasis, compartimentos de batería, etc.
+*Selección de materiales y componentes: Una vez que se tiene un diseño conceptual, se deben seleccionar los materiales y componentes adecuados para su construcción. Esto incluye materiales estructurales para el chasis, ruedas y orugas, motores, baterías, sensores, placas Arduino, etc. Es importante tener en cuenta la calidad, resistencia y compatibilidad de los materiales y componentes seleccionados.
+
+2.- Impresión de las piezas en 3D
+3.- Programación de unity
+4.- Calibración de la SP32
+5.- Armado de las orugas y pruebas con motores (solo circuitos con corriente)
+6.- Implementación Arduino
+La implementación de Arduino es importante en el proceso de desarrollo de un tanque robótico, ya que Arduino es la plataforma de hardware que controlará los distintos componentes del tanque, como motores, sensores, luces, etc. Aquí hay algunos aspectos clave a considerar en este proceso:
+
+*Selección de componentes: Antes de comenzar con la implementación, es importante seleccionar los componentes que se utilizarán y asegurarse de que sean compatibles con Arduino. Esto incluye motores, sensores de proximidad, sensores de línea, módulos de comunicación, etc.
+
+*Diseño del circuito: Una vez seleccionados los componentes, se debe diseñar el circuito eléctrico que conectará estos componentes a la placa Arduino. Esto puede implicar el uso de placas de expansión (shields), breadboards y cables para hacer las conexiones necesarias.
+
+*Desarrollo del código: El siguiente paso es escribir el código necesario para controlar los componentes del tanque. Esto puede incluir la configuración de pines, la lectura de sensores, el control de motores, la comunicación con otros dispositivos, etc. Es importante desarrollar un código limpio y modular que sea fácil de entender y mantener.
+
+*Pruebas y depuración: Una vez que se ha escrito el código, se deben realizar pruebas exhaustivas para asegurarse de que el tanque funcione correctamente en diferentes situaciones y condiciones. Durante estas pruebas, es posible que surjan errores o problemas que requieran depuración y ajustes en el código.
+
+*Optimización del código: Una vez que el tanque esté funcionando correctamente, se puede realizar una optimización del código para mejorar su rendimiento y eficiencia. Esto puede incluir la reducción de la cantidad de memoria utilizada, la optimización de algoritmos y la eliminación de código redundante.
+
+*Documentación: Por último, es importante documentar todo el proceso de implementación Arduino, incluyendo el diseño del circuito, el código desarrollado, las pruebas realizadas y cualquier problema encontrado durante el proceso. Esta documentación será útil para futuras referencias y para facilitar la colaboración con otros miembros del equipo.
+7.- Alambrado de componentes fuera del prototipo
+8.- Prueba de módulos
+9.- Pintura del prototipo
+10.- Armado del tanque 
+11.- Pruebas y depuración finales
+12.- Presupuestos y administración de logística
+9.2	Actividades por Etapa
+
+9.3	Recursos Necesarios
+
+9.4	Cronograma de Ejecución
+
+10.	Diseño del Tanque con Componentes Electrónicos 
+10.1	Estructura del Tanque 
+10.2	Integración de componentes electrónicos 
+11.	Diseño y fabricación de Piezas con impresoras 3D 
+11.1	Selección de Materiales
+11.2	Modelado 3D de las piezas
+11.3	Proceso de impresión 3D
+12.	Visualización del Entorno en Unity
+12.1	Integración de la vista de la cámara en Unity
+12.2	Configuración de la visualización
+13.	Diseño del Sistema de Control
+13.1	Configuración del Arduino WiFi 
+13.2	Desarrollo del código para la comunicación entre Arduino y Unity
+13.3	Implementación de la lógica de control del tanque
