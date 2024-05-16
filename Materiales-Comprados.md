@@ -1,1 +1,12 @@
-Chicos 688z = $25 c/u
+Ricardo:
+Chicos 688zz = $25 c/u
+Grandes 6802zz =$40 c/u
+Total= $65
+
+Cristian:
+Motores= $ 407
+Bateria= $ 650
+Total= $1057
+
+Martin:
+Filamento = $250
