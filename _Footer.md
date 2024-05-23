@@ -537,7 +537,7 @@ Después de imprimir y lijar las piezas, se procederá a la fase de pintura. Par
 
 La pintura en aerosol se elige por su capacidad de proporcionar una cobertura uniforme y un acabado duradero. Se aplicarán varias capas finas para evitar acumulaciones y asegurar una adherencia adecuada. Primero, se limpiarán las piezas impresas para eliminar cualquier residuo de polvo o grasa que pueda afectar la adherencia de la pintura.
 
-El patrón de camuflaje se aplicará mediante el uso de plantillas y técnicas de enmascarado para obtener un diseño consistente y realista. Se alternarán capas de negro y amarillo, permitiendo que cada capa se seque completamente antes de aplicar la siguiente. Este proceso no solo mejora la estética del tanque, sino que también proporciona una capa adicional de protección a las piezas impresas en 3D.
+El patrón de camuflaje se aplicarán hojas secas para obtener un diseño consistente y realista. Se alternarán capas de negro y con la ayuda de las hojas secas y la pintura amarillo, se realizara un manchado para hacer alución a un diseño camuflajeado, permitiendo que cada capa se seque completamente antes de aplicar la siguiente. Este proceso no solo mejora la estética del tanque, sino que también proporciona una capa adicional de protección a las piezas impresas en 3D.
 
 12.	Visualización del Entorno en Unity
 12.1	Integración de la vista de la cámara en Unity
