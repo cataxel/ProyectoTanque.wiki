@@ -482,12 +482,63 @@ Resumen de Cronograma:
 | Presupuestos y Administración      | 3 semanas| Semana 34-36          |
 
 10.	Diseño del Tanque con Componentes Electrónicos 
-10.1	Estructura del Tanque 
+10.1 Estructura del Tanque:
+El diseño del tanque se basa en piezas previamente diseñadas de un prototipo existente. Para la impresión de estas piezas se utilizo el software Cura, optimizando parámetros para asegurar precisión y robustez. A continuación, se describe cada componente estructural en detalle:
+•	Cuerpo (A1): La pieza principal del tanque, con dimensiones de 207 mm de largo, 50 mm de alto y 106 mm de ancho, sirve como la base que soporta todos los demás componentes. Esta pieza fue impresa utilizando Cura, que permitió ajustar la densidad de relleno y la orientación de impresión para garantizar robustez y precisión. Durante la validación del prototipo, se comprobó que el cuerpo podía albergar todos los circuitos electrónicos, motores y baterías, con suficiente espacio y accesibilidad para el cableado. Se añadieron refuerzos internos para soportar el peso de los componentes y resistir el desgaste durante el uso prolongado.
+
+•	Costado izquierdo (A2) y Costado Derecho (A3): Ambas piezas laterales, cada una de 207 mm de largo, 50 mm de alto y 40 mm de ancho, se diseñaron para integrarse perfectamente con el cuerpo del tanque. En el prototipo, estas piezas incluían ranuras y orificios específicos para la fijación de los motores DC y sus engranajes. Utilizando Cura, se optimizó la orientación de impresión y la densidad del relleno para mejorar la calidad de las piezas y reducir el uso de material de soporte. Además, se realizaron pruebas de resistencia para asegurar que las piezas laterales pudieran soportar la tensión y el estrés durante el funcionamiento del tanque.
+       
+
+•	Tapa superior y soportes (A4): Esta pieza, de 209 mm de largo, 96 mm de alto y 11 mm de ancho, cubre la parte superior del tanque y proporciona una plataforma estable para montar la cámara y los servomotores. Durante el prototipo, se añadieron puntos de montaje específicos y rejillas de ventilación para asegurar una adecuada disipación del calor generado por los componentes internos. Con Cura, se lograron superficies lisas y precisas, esenciales para el montaje de componentes móviles como la cámara y los servomotores, lo que permite un control más preciso de estos elementos.
+ 
+
+•	Tapa Frontal (A5) y Tapa Trasera (A6): Estas tapas, de 89.65 mm de largo, 24.99 mm de alto y 24.99 mm de ancho, protegen los componentes internos y permiten el acceso a los puertos de carga y conexión. El prototipo ayudó a definir las ubicaciones óptimas para las aberturas de ventilación y los puntos de conexión. Cura permitió ajustar la precisión de los detalles y asegurar un ajuste perfecto entre las piezas, lo que garantiza una protección eficiente de los componentes internos y facilita el mantenimiento y las actualizaciones.
+    
+ 
 10.2	Integración de componentes electrónicos 
+
+La integración de los componentes electrónicos se basó en las piezas del prototipo, asegurando que cada componente encajara adecuadamente y funcionara de manera eficiente. A continuación, se detalla la integración de los componentes clave:
+
+•	Motores DC: Los motores se posicionaron en el prototipo para asegurar un montaje estable en los costados del tanque. Los soportes diseñados permiten una alineación precisa con los engranajes (B1 y B2), garantizando una transmisión de potencia eficiente y un movimiento suave del tanque. Cura permitió optimizar la densidad del relleno de los soportes, proporcionando la resistencia necesaria sin comprometer la eficiencia de impresión. Se realizaron pruebas de funcionamiento en el prototipo para asegurar que los motores operaran sin problemas y se minimizara el desgaste de los engranajes.
+
+•	Servomotores: Los servomotores, utilizados para la orientación de la cámara y otros movimientos específicos, fueron montados en el prototipo en posiciones que permitieran un rango de movimiento adecuado. Los soportes ajustables diseñados en el prototipo facilitaron la orientación precisa y el ajuste fino de los servomotores, mejorando la funcionalidad del tanque. Cura permitió ajustar los parámetros de impresión para asegurar una superficie suave y una alta precisión en los detalles, esenciales para el movimiento preciso de los servomotores. Además, se integraron mecanismos de amortiguación para reducir las vibraciones y mejorar la estabilidad durante el funcionamiento.
+
+•	Controladores de motores y servomotores (L298N): Los controladores se ubicaron en compartimentos específicos dentro del cuerpo del tanque en el prototipo, asegurando una ventilación adecuada y fácil acceso para el cableado. Cura se utilizó para ajustar el grosor de las paredes y el patrón de relleno, asegurando que los compartimentos fueran lo suficientemente robustos para proteger los controladores. Se añadieron disipadores de calor en el diseño del prototipo para mejorar la eficiencia térmica y prolongar la vida útil de los controladores.
+
+•	ESP32 y Arduino Uno: En el prototipo, el ESP32 y el Arduino Uno se montaron en lugares accesibles para facilitar la programación y la conexión de cables. Se evaluaron diferentes ubicaciones para optimizar la recepción de señales inalámbricas y minimizar las interferencias. Cura permitió ajustar los parámetros de impresión para lograr un equilibrio entre la precisión y la durabilidad de las monturas. Se añadieron conectores modulares en el prototipo para facilitar la instalación y el reemplazo de componentes electrónicos.
+
+•	Cámara: La cámara fue montada en la parte frontal del prototipo del tanque, con soportes ajustables que permitían su orientación precisa. Se realizaron pruebas para asegurar que la cámara proporcionara una vista clara y estable del entorno circundante. La integración con los servomotores se probó para garantizar un control suave y preciso de la orientación de la cámara. Cura se utilizó para optimizar los soportes y asegurarse de que fueran lo suficientemente fuertes para soportar el peso de la cámara y resistir los movimientos durante la operación. Se integró un sistema de estabilización para mejorar la calidad de la imagen y reducir el impacto de las vibraciones.
+
 11.	Diseño y fabricación de Piezas con impresoras 3D 
+El diseño y la fabricación de piezas con impresoras 3D son etapas cruciales en el proceso de creación del tanque. A continuación, se presenta un análisis detallado de cada fase, desde la selección de materiales hasta el proceso de impresión.
 11.1	Selección de Materiales
+La selección adecuada de materiales es esencial para garantizar la calidad y funcionalidad de las piezas del tanque. Para este proyecto, se opta por el uso de filamento PLA (ácido poliláctico) debido a sus propiedades versátiles y su facilidad de impresión. El PLA es un polímero biodegradable y biocompatible derivado de recursos naturales como el almidón de maíz o la caña de azúcar, lo que lo hace respetuoso con el medio ambiente.
+
+Los filamentos PLA en los colores White, Red, Black y Green, con un peso de 1KG cada uno, se seleccionan para diferenciar visualmente las distintas partes del tanque y agregar un toque estético al proyecto. Además, se asegura que los parámetros de impresión del PLA se ajusten a las especificaciones del fabricante, con una temperatura de impresión entre 190°C y 230°C y una temperatura de la cama caliente entre 40°C y 50°C.
+
+Además, el PLA ofrece una combinación de resistencia y facilidad de uso que lo hace ideal para aplicaciones como la fabricación de piezas de tanques RC. Su capacidad para producir detalles finos y su resistencia a la deformación térmica lo convierten en una opción confiable para este proyecto.
+
 11.2	Modelado 3D de las piezas
+El modelado 3D de las piezas del tanque es un proceso crítico que requiere precisión y atención a los detalles. Aunque se parte de un prototipo existente, se emplea el software Cura para optimizar las dimensiones y la geometría de las piezas. Cura ofrece herramientas avanzadas que permiten ajustar parámetros como la densidad de relleno, la velocidad de impresión y el soporte, lo que garantiza una impresión eficiente y resistente.
+
+Durante el modelado, se consideran aspectos funcionales, estéticos y de integración con otros componentes del tanque. Se busca maximizar la resistencia de las piezas mientras se minimiza el consumo de material y el tiempo de impresión. Además, se realizan pruebas de ajuste para asegurar que las piezas encajen correctamente y cumplan con los requisitos de diseño.
+
 11.3	Proceso de impresión 3D
+Una vez completado el modelado 3D de las piezas y optimizados los ajustes en Cura, se procederá al proceso de impresión 3D. Este proceso se llevará a cabo utilizando la impresora Shenzhen Creality y los filamentos PLA seleccionados previamente.
+
+Antes de iniciar la impresión, se verificará que la impresora esté correctamente calibrada y nivelada para garantizar una adhesión adecuada a la plataforma de impresión. Se ajustarán los parámetros de impresión según las recomendaciones del fabricante del filamento y las especificaciones de diseño de las piezas.
+
+El proceso de impresión 3D puede llevar varias horas o incluso días, dependiendo del tamaño y la complejidad de las piezas. Durante el proceso de impresión, se supervisará el funcionamiento de la impresora para detectar cualquier anomalía o problema técnico que pueda afectar la calidad de las piezas, como atascos de filamento o desprendimiento de capas, y se realizarán ajustes si es necesario.
+
+Una vez completada la impresión de todas las piezas, se procederá a retirarlas con cuidado de la plataforma y se realizará un proceso de acabado si es necesario, como eliminación de soportes o lijado de superficies rugosas.
+
+11.4 Pintura y Acabado
+Después de imprimir y lijar las piezas, se procederá a la fase de pintura. Para este proyecto, las piezas del tanque serán pintadas con pintura en aerosol negra y amarilla para crear un patrón de camuflaje. Las orugas del tanque también serán pintadas en negro con detalles de camuflaje amarillo. 
+
+La pintura en aerosol se elige por su capacidad de proporcionar una cobertura uniforme y un acabado duradero. Se aplicarán varias capas finas para evitar acumulaciones y asegurar una adherencia adecuada. Primero, se limpiarán las piezas impresas para eliminar cualquier residuo de polvo o grasa que pueda afectar la adherencia de la pintura.
+
+El patrón de camuflaje se aplicará mediante el uso de plantillas y técnicas de enmascarado para obtener un diseño consistente y realista. Se alternarán capas de negro y amarillo, permitiendo que cada capa se seque completamente antes de aplicar la siguiente. Este proceso no solo mejora la estética del tanque, sino que también proporciona una capa adicional de protección a las piezas impresas en 3D.
+
 12.	Visualización del Entorno en Unity
 12.1	Integración de la vista de la cámara en Unity
 12.2	Configuración de la visualización
