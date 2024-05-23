@@ -234,18 +234,60 @@ public class conectionArduino
 8.2	Diagrama de la arquitectura del sistema
 
 9.	Planificación y Cronograma 
+En esta etapa, se establecerán los objetivos, las tareas y el calendario del proyecto. Se detallarán las actividades necesarias para completar cada fase, desde el diseño del modelo 3D hasta las pruebas finales del tanque. Se asignarán responsables para cada tarea y se definirán hitos clave para monitorear el progreso. Además, se crearán cronogramas detallados que incluirán fechas de inicio y finalización para cada tarea, permitiendo una gestión eficiente del tiempo y recursos. Esta planificación minuciosa asegurará que el proyecto se mantenga en curso y se cumplan los plazos establecidos.
 
 9.1	Etapas del Proyecto
 1.- Diseño del tanque 
 El diseño del tanque es una etapa crucial en el proceso de desarrollo de un tanque robótico, ya que establece las bases para su construcción y funcionamiento:
+
 *Definición de requisitos: Antes de comenzar con el diseño, es importante definir claramente los requisitos y objetivos del tanque. Esto incluye determinar su tamaño, peso, velocidad, capacidad de carga, tipo de terreno sobre el que operará, duración de la batería, entre otros. Estos requisitos servirán como guía durante todo el proceso de diseño.
+
 *Diseño conceptual: Con base en los requisitos establecidos y la investigación realizada, se puede comenzar a desarrollar un diseño conceptual del tanque. Esto puede incluir bocetos, diagramas y modelos 3D que representen la apariencia general y la disposición de los componentes principales, como motores, ruedas, chasis, compartimentos de batería, etc.
+
 *Selección de materiales y componentes: Una vez que se tiene un diseño conceptual, se deben seleccionar los materiales y componentes adecuados para su construcción. Esto incluye materiales estructurales para el chasis, ruedas y orugas, motores, baterías, sensores, placas Arduino, etc. Es importante tener en cuenta la calidad, resistencia y compatibilidad de los materiales y componentes seleccionados.
 
 2.- Impresión de las piezas en 3D
+* Preparación del Modelo 3D:
+Busqueda del tanque: Se buscara un prototipo ya diseñado con las carcateristicas que necesitemos.
+Formato de Exportación: Exporta en formatos STL u OBJ.
+Escalado: Verifica que las dimensiones estén correctamente escaladas.
+
+* Preparación para la Impresión:
+Software de Corte: Importa los archivos en el software de corte (Cura) y ajusta parámetros como resolución y relleno.
+Ajustes de Material: Configura la temperatura de la boquilla y cama según el material.
+
+* Proceso de Impresión:
+Calibración: Asegúrate de que la impresora esté bien calibrada y que la cama esté nivelada.
+Inicio de la Impresión: Monitorea las primeras capas para asegurar la adherencia correcta.
+Supervisión Continua: Revisa periódicamente para detectar problemas como desplazamientos de capa o obstrucciones.
+
+* Post-Procesamiento:
+Retiro de Soportes: Quita los soportes con cuidado utilizando herramientas adecuadas.
+Lijado y Acabado: Lija las superficies y aplica masilla si es necesario para un mejor acabado.
+Montaje: Ensambla las piezas utilizando adhesivos si es necesario.
+
+* Validación del Ensamblaje
+Pruebas Funcionales: Asegúrate de que las piezas ensambladas funcionen correctamente.
+Ajustes Finales: Realiza los ajustes necesarios para corregir problemas detectados.
+
 3.- Programación de unity
+
 4.- Calibración de la SP32
-5.- Armado de las orugas y pruebas con motores (solo circuitos con corriente)
+
+5.- Armado de las orugas y pruebas con motores (solo circuitos con corriente):
+* Ensamblaje de las Orugas
+Montaje de Componentes: Ensambla las orugas y los componentes mecánicos del sistema de tracción del tanque.
+Verificación de Ajustes: Asegúrate de que las orugas estén correctamente alineadas y ajustadas.
+* Instalación de Motores
+Montaje de Motores: Instala los motores en su posición y conéctalos a la circuitería de control.
+Conexión Eléctrica: Realiza las conexiones eléctricas necesarias, asegurando que estén firmes y seguras.
+* Pruebas de Movimiento
+Pruebas Iniciales: Realiza pruebas de movimiento básicas para asegurar que las orugas se muevan correctamente.
+Monitorización de Corriente: Monitorea el consumo de corriente y la temperatura de los motores durante las pruebas.
+* Ajustes y Mantenimiento
+Ajustes Físicos: Realiza ajustes físicos necesarios en las orugas o motores para mejorar el rendimiento.
+Revisión de Circuitos: Verifica que todos los circuitos estén funcionando correctamente y sin sobrecargas.
+
 6.- Implementación Arduino
 La implementación de Arduino es importante en el proceso de desarrollo de un tanque robótico, ya que Arduino es la plataforma de hardware que controlará los distintos componentes del tanque, como motores, sensores, luces, etc. Aquí hay algunos aspectos clave a considerar en este proceso:
 
@@ -261,16 +303,183 @@ La implementación de Arduino es importante en el proceso de desarrollo de un ta
 
 *Documentación: Por último, es importante documentar todo el proceso de implementación Arduino, incluyendo el diseño del circuito, el código desarrollado, las pruebas realizadas y cualquier problema encontrado durante el proceso. Esta documentación será útil para futuras referencias y para facilitar la colaboración con otros miembros del equipo.
 7.- Alambrado de componentes fuera del prototipo
-8.- Prueba de módulos
+8.- Prueba de módulos:
+* Pruebas Individuales:
+Módulos Electrónicos: Prueba cada componente electrónico individualmente (motores, sensores, SP32) para asegurar su correcto funcionamiento.
+Firmware Básico: Carga firmware de prueba en el SP32 para verificar la comunicación con cada módulo (p.ej., lectura de sensores, control de motores).
+
+* Integración Parcial:
+Sub-sistemas: Integra pequeños grupos de componentes para probar la interacción entre ellos. Por ejemplo, prueba el control de los motores con los sensores de posición.
+Diagnóstico: Usa herramientas de diagnóstico y monitoreo para evaluar el rendimiento de cada módulo y su integración.
+
+* Ajustes y Correcciones:
+Depuración: Identificar y corrigir cualquier fallo en el funcionamiento de los módulos. Realiza ajustes en el hardware o firmware según sea necesario.
+Optimización: Mejora el rendimiento ajustando parámetros y calibraciones.
+
 9.- Pintura del prototipo
+
 10.- Armado del tanque 
+
 11.- Pruebas y depuración finales
+
 12.- Presupuestos y administración de logística
-9.2	Actividades por Etapa
 
-9.3	Recursos Necesarios
+9.2 Actividades por Etapa del Proyecto del Tanque
 
-9.4	Cronograma de Ejecución
+**1. Planificación y Cronograma**
+- Definir objetivos y alcance del proyecto
+- Asignar roles y responsabilidades
+- Desarrollar cronogramas y hitos clave
+
+**2. Diseño del Modelo 3D**
+- Creación del diseño inicial del tanque
+- Optimización y división del modelo en piezas imprimibles
+- Verificación y ajustes de dimensiones
+
+**3. Impresión de las Piezas en 3D**
+- Preparación de archivos para impresión (STL/OBJ)
+- Configuración de parámetros de impresión
+- Impresión y post-procesamiento de piezas
+
+**4. Programación en Unity**
+- Configuración del proyecto en Unity
+- Importación y configuración del modelo 3D
+- Implementación de física, controles y lógica del tanque
+
+**5. Calibración del SP32**
+- Instalación y configuración del entorno de desarrollo
+- Programación del firmware del SP32
+- Calibración y pruebas de sensores y actuadores
+
+**6. Armado de las Orugas y Pruebas con Motores**
+- Ensamblaje de orugas y sistema de tracción
+- Instalación y conexión de motores
+- Pruebas de movimiento y ajustes de hardware
+
+**7. Alambrado de Componentes Fuera del Prototipo**
+- Diseño y construcción del circuito en protoboard
+- Conexión y pruebas iniciales de componentes electrónicos
+- Verificación de conexiones y continuidad
+
+**8. Prueba de Módulos**
+- Pruebas individuales de componentes (motores, sensores, SP32)
+- Integración y pruebas parciales de sub-sistemas
+- Depuración y optimización de módulos
+
+**9. Pintura del Prototipo**
+- Preparación de superficies (limpieza y lijado)
+- Aplicación de imprimación y capas de pintura
+- Detalles y acabados finales
+
+**10. Armado del Tanque**
+- Ensamblaje completo del tanque
+- Instalación final de componentes electrónicos y mecánicos
+- Verificación de alineación y funcionamiento
+
+**11. Pruebas y Depuración Finales**
+- Pruebas funcionales completas en entorno controlado
+- Identificación y corrección de errores
+- Validación final de todas las funciones
+
+**12. Presupuestos y Administración de Logística**
+- Estimación y seguimiento de costos
+- Gestión de proveedores y adquisición de materiales
+- Coordinación logística y planificación financiera
+
+9.3 Recursos Necesarios del Proyecto del Tanque
+
+**Materiales:**
+- Filamento para impresión 3D (PLA, ABS)
+- Pintura, imprimación y sellador
+- Componentes electrónicos (SP32, motores, sensores, cables)
+- Adhesivos y fijaciones (tornillos, bridas, clips)
+
+**Herramientas:**
+- Impresora 3D
+- Software de diseño 3D (Blender, Tinkercad)
+- Herramientas de soldadura y prototipado (soldadores, protoboard)
+- Equipos de medición y prueba (multímetro, osciloscopio)
+
+**Software:**
+- Unity 3D y Visual Studio
+- IDE para SP32 (Arduino IDE, PlatformIO)
+- Software de corte para impresión 3D (Cura, PrusaSlicer)
+
+**Recursos Humanos:**
+- Diseñadores 3D
+- Desarrolladores de software y firmware
+- Ingenieros electrónicos
+- Técnicos en prototipado y ensamblaje
+
+9.4 Cronograma de Ejecución del Proyecto del Tanque
+
+**Semana 1-2: Planificación y Cronograma**
+- Definición de objetivos y alcance
+- Asignación de roles y responsabilidades
+- Desarrollo del cronograma detallado
+
+**Semana 3-5: Diseño del Modelo 3D**
+- Creación y optimización del modelo 3D
+- División del modelo en piezas imprimibles
+- Verificación y ajustes de dimensiones
+
+**Semana 6-8: Impresión de las Piezas en 3D**
+- Preparación y configuración de archivos para impresión
+- Impresión de piezas y post-procesamiento
+
+**Semana 9-12: Programación en Unity**
+- Configuración y desarrollo en Unity
+- Importación y configuración del modelo 3D
+- Implementación de física y controles
+
+**Semana 13-15: Calibración del SP32**
+- Instalación y programación del firmware
+- Calibración y pruebas de sensores y actuadores
+
+**Semana 16-18: Armado de las Orugas y Pruebas con Motores**
+- Ensamblaje de orugas y sistema de tracción
+- Instalación y pruebas de motores
+
+**Semana 19-21: Alambrado de Componentes Fuera del Prototipo**
+- Diseño y construcción del circuito en protoboard
+- Conexión y pruebas de componentes
+
+**Semana 22-24: Prueba de Módulos**
+- Pruebas individuales y parciales de componentes
+- Integración y optimización de módulos
+
+**Semana 25-27: Pintura del Prototipo**
+- Preparación de superficies y aplicación de imprimación
+- Pintura y detalles finales
+
+**Semana 28-30: Armado del Tanque**
+- Ensamblaje completo del tanque
+- Instalación final de componentes
+
+**Semana 31-33: Pruebas y Depuración Finales**
+- Pruebas funcionales completas
+- Identificación y corrección de errores
+
+**Semana 34-36: Presupuestos y Administración de Logística**
+- Estimación y seguimiento de costos
+- Gestión de proveedores y logística
+
+Resumen de Cronograma:
+
+| Actividad                          | Duración | Tiempo Estimado       |
+|------------------------------------|----------|-----------------------|
+| Planificación y Cronograma         | 2 semanas| Semana 1-2            |
+| Diseño del Modelo 3D               | 3 semanas| Semana 3-5            |
+| Impresión de las Piezas en 3D      | 3 semanas| Semana 6-8            |
+| Programación en Unity              | 4 semanas| Semana 9-12           |
+| Calibración del SP32               | 3 semanas| Semana 13-15          |
+| Armado de Orugas y Pruebas         | 3 semanas| Semana 16-18          |
+| Alambrado de Componentes           | 3 semanas| Semana 19-21          |
+| Prueba de Módulos                  | 3 semanas| Semana 22-24          |
+| Pintura del Prototipo              | 3 semanas| Semana 25-27          |
+| Armado del Tanque                  | 3 semanas| Semana 28-30          |
+| Pruebas y Depuración Finales       | 3 semanas| Semana 31-33          |
+| Presupuestos y Administración      | 3 semanas| Semana 34-36          |
 
 10.	Diseño del Tanque con Componentes Electrónicos 
 10.1	Estructura del Tanque 
