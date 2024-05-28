@@ -272,7 +272,6 @@ Ajustes Finales: Realiza los ajustes necesarios para corregir problemas detectad
 
 3.- Programación de unity
 
-4.- Calibración de la SP32
 
 5.- Armado de las orugas y pruebas con motores (solo circuitos con corriente):
 * Ensamblaje de las Orugas
@@ -302,7 +301,9 @@ La implementación de Arduino es importante en el proceso de desarrollo de un ta
 *Optimización del código: Una vez que el tanque esté funcionando correctamente, se puede realizar una optimización del código para mejorar su rendimiento y eficiencia. Esto puede incluir la reducción de la cantidad de memoria utilizada, la optimización de algoritmos y la eliminación de código redundante.
 
 *Documentación: Por último, es importante documentar todo el proceso de implementación Arduino, incluyendo el diseño del circuito, el código desarrollado, las pruebas realizadas y cualquier problema encontrado durante el proceso. Esta documentación será útil para futuras referencias y para facilitar la colaboración con otros miembros del equipo.
+
 7.- Alambrado de componentes fuera del prototipo
+
 8.- Prueba de módulos:
 * Pruebas Individuales:
 Módulos Electrónicos: Prueba cada componente electrónico individualmente (motores, sensores, SP32) para asegurar su correcto funcionamiento.
@@ -317,95 +318,113 @@ Depuración: Identificar y corrigir cualquier fallo en el funcionamiento de los 
 Optimización: Mejora el rendimiento ajustando parámetros y calibraciones.
 
 9.- Pintura del prototipo
+1. Adquisición de Materiales
+Primero fuimos por la pintura, la liga y el algodón.
+Pintura: Elegimos una pintura adecuada para superficies plásticas, asegurándonos de que tuviera buena adherencia y durabilidad.
+Liga: Compramos liga para usarla en la fijación temporal de las piezas o para crear efectos específicos en el prototipo.
+Algodón: Adquirimos algodón para emplearlo en la aplicación de la pintura o para efectos decorativos adicionales.
+
+2. Preparación de las Piezas
+Luego llegamos y lijamos levemente las piezas de plástico.
+Lijado: Utilizamos papel de lija de grano fino para lijar las superficies plásticas del prototipo. Este paso es crucial para asegurar que la pintura se adhiera correctamente. Un lijado ligero ayuda a eliminar cualquier residuo o imperfección en la superficie, creando una base uniforme para la aplicación de la pintura.
+
+3. Aplicación de la Pintura
+Después les aplicamos las capas de pintura.
+Primera capa: Aplicamos una primera capa de pintura, asegurándonos de cubrir toda la superficie uniformemente. Esta capa actúa como base.
+Secado: Dejamos secar la primera capa según las indicaciones del fabricante de la pintura.
+Capas adicionales: Aplicamos capas adicionales según fuese necesario para lograr la opacidad y el acabado deseado. Cada capa adicional se aplicó después de que la anterior estuviera completamente seca.
+
+4. Creación de Detalles Decorativos
+También juntamos ramitas, hojas para las figuras.
+Recolección de materiales naturales: Buscamos y recolectamos ramitas, hojas y otros elementos naturales que pudieran servir como detalles decorativos para el prototipo.
+Incorporación en el prototipo: Utilizamos estos materiales para crear figuras y detalles adicionales, dándole un aspecto más realista y detallado al prototipo. Estos elementos naturales pueden ser pegados o fijados al prototipo usando la liga o pegamento adecuado.
 
 10.- Armado del tanque 
 
+
 11.- Pruebas y depuración finales
 
-12.- Presupuestos y administración de logística
-
 9.2 Actividades por Etapa del Proyecto del Tanque
-
-**1. Planificación y Cronograma**
+1. Planificación y Cronograma
 - Definir objetivos y alcance del proyecto
 - Asignar roles y responsabilidades
 - Desarrollar cronogramas y hitos clave
 
-**2. Diseño del Modelo 3D**
+2. Diseño del Modelo 3D
 - Creación del diseño inicial del tanque
 - Optimización y división del modelo en piezas imprimibles
 - Verificación y ajustes de dimensiones
 
-**3. Impresión de las Piezas en 3D**
+3. Impresión de las Piezas en 3D
 - Preparación de archivos para impresión (STL/OBJ)
 - Configuración de parámetros de impresión
 - Impresión y post-procesamiento de piezas
 
-**4. Programación en Unity**
+4. Programación en Unity
 - Configuración del proyecto en Unity
 - Importación y configuración del modelo 3D
 - Implementación de física, controles y lógica del tanque
 
-**5. Calibración del SP32**
+5. Calibración del SP32
 - Instalación y configuración del entorno de desarrollo
 - Programación del firmware del SP32
 - Calibración y pruebas de sensores y actuadores
 
-**6. Armado de las Orugas y Pruebas con Motores**
+6. Armado de las Orugas y Pruebas con Motores
 - Ensamblaje de orugas y sistema de tracción
 - Instalación y conexión de motores
 - Pruebas de movimiento y ajustes de hardware
 
-**7. Alambrado de Componentes Fuera del Prototipo**
+7. Alambrado de Componentes Fuera del Prototipo
 - Diseño y construcción del circuito en protoboard
 - Conexión y pruebas iniciales de componentes electrónicos
 - Verificación de conexiones y continuidad
 
-**8. Prueba de Módulos**
+8. Prueba de Módulos
 - Pruebas individuales de componentes (motores, sensores, SP32)
 - Integración y pruebas parciales de sub-sistemas
 - Depuración y optimización de módulos
 
-**9. Pintura del Prototipo**
+9. Pintura del Prototipo
 - Preparación de superficies (limpieza y lijado)
 - Aplicación de imprimación y capas de pintura
 - Detalles y acabados finales
 
-**10. Armado del Tanque**
+10. Armado del Tanque
 - Ensamblaje completo del tanque
 - Instalación final de componentes electrónicos y mecánicos
 - Verificación de alineación y funcionamiento
 
-**11. Pruebas y Depuración Finales**
+11. Pruebas y Depuración Finales
 - Pruebas funcionales completas en entorno controlado
 - Identificación y corrección de errores
 - Validación final de todas las funciones
 
-**12. Presupuestos y Administración de Logística**
+12. Presupuestos y Administración de Logística
 - Estimación y seguimiento de costos
 - Gestión de proveedores y adquisición de materiales
 - Coordinación logística y planificación financiera
 
 9.3 Recursos Necesarios del Proyecto del Tanque
 
-**Materiales:**
+Materiales:
 - Filamento para impresión 3D (PLA, ABS)
 - Pintura, imprimación y sellador
 - Componentes electrónicos (SP32, motores, sensores, cables)
 - Adhesivos y fijaciones (tornillos, bridas, clips)
 
-**Herramientas:**
+Herramientas:
 - Impresora 3D
 - Software de diseño 3D (Blender, Tinkercad)
 - Herramientas de soldadura y prototipado (soldadores, protoboard)
 - Equipos de medición y prueba (multímetro, osciloscopio)
 
-**Software:**
+Software:
 - Unity 3D y Visual Studio
 - IDE para SP32 (Arduino IDE, PlatformIO)
 - Software de corte para impresión 3D (Cura, PrusaSlicer)
 
-**Recursos Humanos:**
+Recursos Humanos:
 - Diseñadores 3D
 - Desarrolladores de software y firmware
 - Ingenieros electrónicos
@@ -413,54 +432,54 @@ Optimización: Mejora el rendimiento ajustando parámetros y calibraciones.
 
 9.4 Cronograma de Ejecución del Proyecto del Tanque
 
-**Semana 1-2: Planificación y Cronograma**
+Semana 1-2: Planificación y Cronograma
 - Definición de objetivos y alcance
 - Asignación de roles y responsabilidades
 - Desarrollo del cronograma detallado
 
-**Semana 3-5: Diseño del Modelo 3D**
+Semana 3-5: Diseño del Modelo 3D
 - Creación y optimización del modelo 3D
 - División del modelo en piezas imprimibles
 - Verificación y ajustes de dimensiones
 
-**Semana 6-8: Impresión de las Piezas en 3D**
+Semana 6-8: Impresión de las Piezas en 3D
 - Preparación y configuración de archivos para impresión
 - Impresión de piezas y post-procesamiento
 
-**Semana 9-12: Programación en Unity**
+Semana 9-12: Programación en Unity
 - Configuración y desarrollo en Unity
 - Importación y configuración del modelo 3D
 - Implementación de física y controles
 
-**Semana 13-15: Calibración del SP32**
+Semana 13-15: Calibración del SP32
 - Instalación y programación del firmware
 - Calibración y pruebas de sensores y actuadores
 
-**Semana 16-18: Armado de las Orugas y Pruebas con Motores**
+Semana 16-18: Armado de las Orugas y Pruebas con Motores
 - Ensamblaje de orugas y sistema de tracción
 - Instalación y pruebas de motores
 
-**Semana 19-21: Alambrado de Componentes Fuera del Prototipo**
+Semana 19-21: Alambrado de Componentes Fuera del Prototipo
 - Diseño y construcción del circuito en protoboard
 - Conexión y pruebas de componentes
 
-**Semana 22-24: Prueba de Módulos**
+Semana 22-24: Prueba de Módulos
 - Pruebas individuales y parciales de componentes
 - Integración y optimización de módulos
 
-**Semana 25-27: Pintura del Prototipo**
+Semana 25-27: Pintura del Prototipo
 - Preparación de superficies y aplicación de imprimación
 - Pintura y detalles finales
 
-**Semana 28-30: Armado del Tanque**
+Semana 28-30: Armado del Tanque
 - Ensamblaje completo del tanque
 - Instalación final de componentes
 
-**Semana 31-33: Pruebas y Depuración Finales**
+Semana 31-33: Pruebas y Depuración Finales
 - Pruebas funcionales completas
 - Identificación y corrección de errores
 
-**Semana 34-36: Presupuestos y Administración de Logística**
+Semana 34-36: Presupuestos y Administración de Logística
 - Estimación y seguimiento de costos
 - Gestión de proveedores y logística
 
