@@ -303,6 +303,20 @@ La implementación de Arduino es importante en el proceso de desarrollo de un ta
 *Documentación: Por último, es importante documentar todo el proceso de implementación Arduino, incluyendo el diseño del circuito, el código desarrollado, las pruebas realizadas y cualquier problema encontrado durante el proceso. Esta documentación será útil para futuras referencias y para facilitar la colaboración con otros miembros del equipo.
 
 7.- Alambrado de componentes fuera del prototipo
+Dentro de los componentes que utilizamos para el correcto funcionamiento tenemos los siguientes:
+*ESP32
+*Arduino Mega 
+*Servo motores
+*Motores DC
+*Motores
+*Controladores de motores
+*Mini Protoboard
+*Shield para motores
+Ahora que conocemos los componentes, vamos a explicar como fue el alambrado de dichos componentes.
+Primero realizamos la conexión del ESP32, el cual tiene pines Rx y Tx, los cuales fueron conectados al Arduino Mega en los pines correspondientes Rx1 y Tx1, conexión de forma cruzada (es decir, Rx con Tx1 y Tx con Rx1). 
+Después montamos el Shield para motores encima de nuestro Arduino Mega, justamente en los pines Rx y Tx hasta el GND del lado derecho, con la finalidad de manejar desde el Shield los 4 motores DC que controlarán el movimiento del tanque, por lo que en el Shield, en la parte de M1 correspondiente a Motor1, se hizo la conexión de la parte izquierda del tanque, mientras en el M2, de Motor2 se hizo la conexión de la parte derecha del tanque, en este mismo Shield debemos de alimentar con corriente y tierra para que funcione de manera adecuada.
+Ahora pasamos a 2 servo motores, encargados de levantar el tanque hasta 130°, con la finalidad de que el tiro se eleve en base a las teclas pulsadas, mientras que otro servo motor lo utilizamos para que mueva nuestras balas hacia adelante y sean los motores los encargados de aventar la bala. Estos servos necesitan corriente y tierra, por lo que se conectan cada uno a uno de estas partes y la otra a un pin digital, para que lea la accion que debe de hacer.
+Por último tenemos los motores, encargados de girar a gran velocidad y que cuando la bala entre en contacto con ellos, la dispare hacia adelante ocasionando que pase por el tubo del cañón hacia afuera, estos motores necesitan de un controlador cada uno para funcionar, estos motores se conectan al controlador y el controlador necesita de corriente y tierra directa, mientras que otra parte se conecta al Shield de motores en el apartado de servo motores.
 
 8.- Prueba de módulos:
 * Pruebas Individuales:
