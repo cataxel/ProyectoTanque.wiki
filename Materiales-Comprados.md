@@ -10,3 +10,9 @@ Total= $1057
 
 Martin:
 Filamento = $250
+Tornillos = $60
+Motor y Controladores = $251
+Total = $561
+
+Nacho:
+Pintura = $220
