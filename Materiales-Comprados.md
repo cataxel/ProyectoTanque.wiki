@@ -7,6 +7,8 @@ Cristian:
 Motores= $ 407
 Bateria= $ 650
 Total= $1057
+Reembolso = $177
+Total = $880
 
 Martin:
 Filamento = $250
